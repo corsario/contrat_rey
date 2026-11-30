@@ -13,3 +13,10 @@ keystore.properties
 android/local.properties
 android/.gradle/
 android/app/build/
+
+*.jks
+*.keystore
+keystore.properties
+android/local.properties
+android/.gradle/
+android/app/build/

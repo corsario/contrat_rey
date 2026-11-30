@@ -1,0 +1,6 @@
+{
+  "name": "ObraPago",
+  "description": "Control offline de asistencia, producción a destajo y nómina semanal en CUP para obras de construcción.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
